@@ -1,19 +1,18 @@
 # react-native-notiflink
 
-Unified notifications and deep links for React Native
+Unified notifications and deep links for React Native.
 
-## Installation
+## Features
 
+- Unified API for Push Notifications and Deep Links
+- Handles App State (Foreground, Background, Killed)
+- TypeScript Support
 
-```sh
-npm install react-native-notiflink
-```
 
 
 ## Usage
 
 
-```js
 import { multiply } from 'react-native-notiflink';
 
 // ...
